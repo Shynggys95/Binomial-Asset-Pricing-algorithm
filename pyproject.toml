@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binomlib"
+version = "0.1.0"
+description = "A binomial option pricing library with replication"
+authors = [
+    { name="Shynggys Magzanov", email="shynggys.magzanov@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
